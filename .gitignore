@@ -1,0 +1,16 @@
+# Secrets and local settings
+.env
+
+# Raw data (large, not redistributed; see README for the download link)
+01_raw_data/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editor
+.vscode/
+.idea/

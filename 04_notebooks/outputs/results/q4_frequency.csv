@@ -1,0 +1,6 @@
+frequency_bucket,customers,revenue
+1 order,1605,536890.8
+2 orders,938,612229.67
+3-5 orders,1508,2042778.05
+6-10 orders,925,2558492.66
+11+ orders,876,11072523.59
